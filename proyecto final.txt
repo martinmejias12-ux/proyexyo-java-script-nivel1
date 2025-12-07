@@ -1,0 +1,24 @@
+
+
+Crear una página html que contenga 5 (cinco) párrafos con cualquier tipo de información y a partir de ese documento crear un script que informe por medio de una ventana alert cuál de los 5 párrafos es el que contiene mayor cantidad de letras.
+
+ 
+
+       Consideraciones:
+
+Puede hacer uso de CSS.
+Se recomienda usar:
+Selectores Obtenedores (get).
+Funciones
+Arreglos
+Estructuras iterativas
+ 
+
+Entrega del proyecto:
+
+Debe cargar al sistema UN archivo comprimido con la carpeta del proyecto.
+El nombre del archivo comprimido debe tener el siguiente formato:
+Nombre_Apellido_JAVASCRIPT_I.rar
+Por ejemplo: Petra_Flores_JAVASCRIPT_I.rar
+
+Los proyectos que no cumplan con las indicaciones de entrega, serán penalizados.

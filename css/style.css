@@ -1,0 +1,99 @@
+.containerPrincipal{
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin: 20px auto;
+    max-width: 1500px;
+    padding: 40px auto;
+    width: 90%;  
+
+}
+
+.parrafos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    
+   
+}
+
+
+
+.parrafo1, .parrafo2, .parrafo3, .parrafo4, .parrafo5{
+    border-style: solid;
+    border-color: black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;    
+    font-size: 24px ;
+    height: auto;
+    justify-content: space-between;
+    margin: 10px auto;
+    padding: 20px;
+    text-align: justify;  
+    
+}
+
+.parrafo1{
+    background-color: yellow;
+    
+    
+}
+.parrafo2{
+    background-color: blue;
+    color: white;   
+     
+    
+}
+.parrafo3{
+    background-color: green;
+    color: white;  
+      
+    
+}
+.parrafo4{
+    background-color: brown;
+    color: white;    
+    
+}
+.parrafo5{
+    background-color: purple;
+    color: white;    
+    
+}
+
+/*Para laptops/desktop, 992px y por encima*/
+
+@media only screen and (max-width: 992px) {
+
+    .containerPrincipal{
+        grid-template-columns: 2fr;
+    }
+
+    
+}
+
+/*Dispositivos medianos, tablets 768px y por encima*/
+@media only screen and (max-width: 768px) {
+
+    .containerPrincipal{
+        grid-template-columns: 1fr;
+    }
+    
+    .parrafos{
+        grid-template-columns: 1fr;
+        
+    }
+
+    
+
+
+}
+
+/*Dispositivos pqueños, tablets y celulares 600px y por encima*/
+@media only screen and (max-width: 600px) {
+
+    
+
+}
